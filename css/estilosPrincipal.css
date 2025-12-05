@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#cabecera{
+    width: 100%;
+    background-color: #6d27a6;
+    height: 250px;
+}
+#menu_principal{
+    position: relative;
+    float: left;
+}
+
+#cabecera ul {
+    list-style: none;
+  
+}
+#cabecera ul li{
+     display: inline-block;
+     
+}
+#cabecera ul li a{
+    text-decoration: none;
+   color: white;
+   gap: 60px;
+}
+
